@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda Vintage - Angie</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Source+Sans+Pro&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="miCarrito.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="#">VINTAGE SELECTION</a>
+            <div class="ms-auto d-flex align-items-center">
+                <span class="cart-icon">🛒</span>
+                <span id="badge" class="badge rounded-pill bg-dark">0</span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-5">
+        <div class="row">
+            <div class="col-lg-8">
+                <div class="row row-cols-1 row-cols-md-2 g-4">
+                    
+                    <div class="col">
+                        <div class="card h-100 product-card border-0">
+                            <img src="camarita.png" class="card-img-top img-producto" alt="Cámara Retro">
+                            <div class="card-body">
+                                <h5 class="card-title">Cámara Retro</h5>
+                                <p class="price">$3.500.000</p>
+                                <button class="btn btn-agregar" data-nombre="Cámara Retro" data-precio="120000">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card h-100 product-card border-0">
+                            <img src="tocadiscc.jpg" class="card-img-top img-producto" alt="Vinilo Clásico">
+                            <div class="card-body">
+                                <h5 class="card-title">Toca Disco Clásico</h5>
+                                <p class="price">$4.000.000</p>
+                                <button class="btn btn-agregar" data-nombre="Vinilo Clásico" data-precio="85000">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card h-100 product-card border-0">
+                            <img src="reloj.jpg" class="card-img-top img-producto" alt="Reloj de Cuerda">
+                            <div class="card-body">
+                                <h5 class="card-title">Reloj de Cuerda</h5>
+                                <p class="price">$850.000</p>
+                                <button class="btn btn-agregar" data-nombre="Reloj de Cuerda" data-precio="150000">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card h-100 product-card border-0">
+                            <img src="lampara.jpg" class="card-img-top img-producto" alt="Lámpara Mid-Century">
+                            <div class="card-body">
+                                <h5 class="card-title">Lámpara Mid-Century</h5>
+                                <p class="price">$750.000</p>
+                                <button class="btn btn-agregar" data-nombre="Lámpara Mid-Century" data-precio="210000">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="col-lg-4">
+                <div class="sticky-top" style="top: 100px;">
+                    <div class="cart-container p-4">
+                        <h4 class="mb-4">Tu Compra</h4>
+                        <ul id="lista-carrito" class="list-unstyled">
+                        </ul>
+                        <hr>
+                        <div class="d-flex justify-content-between mb-3">
+                            <strong>Total:</strong>
+                            <span>$<span id="total">0</span></span>
+                        </div>
+                        <button id="btn-vaciar" class="btn btn-outline-dark w-100">Vaciar Carrito</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="miCarrito.js"></script>
+</body>
+</html>
